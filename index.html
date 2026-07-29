@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Taman Nasional Way Kambas (TNWK) — Benteng Terakhir Perlindungan Satwa Liar di Sumatera. Wisata edukasi gajah, konservasi satwa, dan ekowisata di Lampung.">
+  <meta name="theme-color" content="#2D5A27">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+
+  <!--
+    ============================================================
+    KEAMANAN: Content-Security-Policy
+    Membatasi sumber daya hanya ke domain tepercaya.
+    Tidak ada 'unsafe-inline' untuk script — semua JS via
+    file eksternal. Tidak ada eval(). Semua resource HTTPS.
+    ============================================================
+  -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    style-src 'self' https://fonts.googleapis.com;
+    font-src 'self' https://fonts.gstatic.com;
+    img-src 'self' data:;
+    frame-src https://www.google.com https://www.youtube.com;
+    script-src 'self';
+    base-uri 'self';
+    form-action 'self' https://formspree.io;
+  ">
+
+  <!-- Preconnect untuk performa Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts: Playfair Display (heading) + Inter (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet utama -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon emoji (inline SVG, zero dependency) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐘</text></svg>">
+
+  <title>Taman Nasional Way Kambas (TNWK) | Konservasi & Wisata Edukasi Lampung</title>
+</head>
+<body>
+
+  <!-- ============================================================
+       SKIP LINK — Aksesibilitas: langsung ke konten utama
+       ============================================================ -->
+  <a href="#main" class="skip-link" aria-label="Langsung ke konten utama">
+    Langsung ke konten utama
+  </a>
+
+  <!-- ============================================================
+       NAVBAR — Sticky, transparan → solid saat scroll
+       ============================================================ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="TNWK beranda">
+        TNW<span>K</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" type="button">
+        <span class="nav-toggle-box">
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+        </span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" role="navigation" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#konservasi" class="nav-link">Konservasi</a></li>
+          <li><a href="#fauna" class="nav-link">Flora &amp; Fauna</a></li>
+          <li><a href="#aktivitas" class="nav-link">Aktivitas</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#info" class="nav-link">Info</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN — Konten utama halaman
+       ============================================================ -->
+  <main id="main">
+
+    <!-- ============================================================
+         SECTION 1: HERO — Fullscreen dengan overlay
+         ============================================================ -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <!--
+          KEAMANAN: loading="lazy" untuk defer loading,
+          fetchpriority="high" untuk Hero (prioritas tinggi).
+        -->
+        <img
+          src="assets/images/hero-bg.jpg"
+          alt="Pemandangan hutan tropis dari ketinggian, dengan kanopi hijau lebat dan jalan setapak"
+          loading="eager"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-badge">Taman Nasional Way Kambas</span>
+        <h1 class="hero-title">
+          Benteng Terakhir<br>
+          <span>Perlindungan Satwa Liar</span>
+        </h1>
+        <p class="hero-tagline">— Sumatera bagian selatan —</p>
+        <p class="hero-desc">
+          Jelajahi keajaiban alam, belajar konservasi gajah Sumatera,
+          dan rasakan pengalaman ekowisata yang tak terlupakan di
+          Lampung.
+        </p>
+        <div class="hero-actions">
+          <a href="#info" class="btn btn-primary" aria-label="Rencanakan kunjungan ke TNWK">
+            Rencanakan Kunjungan
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#tentang" class="btn btn-secondary">Jelajahi</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero-scroll-icon"></span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2: TENTANG — Sejarah & profil TNWK
+         ============================================================ -->
+    <section id="tentang" class="section" aria-labelledby="tentang-title">
+      <div class="container">
+        <div class="tentang-grid">
+          <div class="tentang-image reveal">
+            <div class="tentang-video-play">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <iframe
+              src="https://www.youtube.com/embed/TVm2xWZqiJw"
+              title="TNWK New Concept 2023"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="tentang-content reveal reveal-delay-1">
+            <span class="section-label">Profil</span>
+            <h2 id="tentang-title" class="section-title">Tentang TNWK</h2>
+            <div class="section-divider" aria-hidden="true"></div>
+            <p>
+              <strong>Taman Nasional Way Kambas (TNWK)</strong> adalah kawasan konservasi
+              seluas ±1.300 km² yang terletak di Desa Rajabasa Lama, Kecamatan Labuhan Ratu,
+              Kabupaten Lampung Timur, Provinsi Lampung.
+            </p>
+            <p>
+              Didirikan sebagai kawasan konservasi pada tahun 1985, kemudian ditetapkan
+              resmi sebagai Taman Nasional melalui SK Menteri Kehutanan tahun 1991, dan
+              dikukuhkan kembali pada tahun 1997. Kawasan ini dijuluki
+              <strong>"Benteng Terakhir"</strong> perlindungan satwa liar di Sumatera
+              bagian selatan.
+            </p>
+            <p>
+              Dengan lima tipe ekosistem — hutan rawa, padang rumput, savana, dan hutan
+              dataran rendah — TNWK menjadi rumah bagi keanekaragaman hayati yang luar
+              biasa, termasuk Gajah Sumatera, Harimau Sumatera, dan Badak Sumatera.
+            </p>
+
+            <div class="tentang-stats">
+              <div class="tentang-stat">
+                <div class="tentang-stat-value">1.300</div>
+                <div class="tentang-stat-label">km² Luas Kawasan</div>
+              </div>
+              <div class="tentang-stat">
+                <div class="tentang-stat-value">1985</div>
+                <div class="tentang-stat-label">Tahun Didirikan</div>
+              </div>
+              <div class="tentang-stat">
+                <div class="tentang-stat-value">5</div>
+                <div class="tentang-stat-label">Tipe Ekosistem</div>
+              </div>
+            </div>
+
+            <div class="route-box" style="margin-top: 20px;">
+              <h4>Lokasi &amp; Akses</h4>
+              <p>
+                <strong>Jarak dari Bandar Lampung:</strong> ±110–112 km (±2–3 jam)
+                via Jalan Lintas Timur Sumatera → Sukadana/Way Jepara → Rajabasa Lama.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3: IKON KONSERVASI — Gajah Sumatera & PLG
+         ============================================================ -->
+    <section id="konservasi" class="section konservasi" aria-labelledby="konservasi-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Ikon Konservasi</span>
+          <h2 id="konservasi-title" class="section-title">Gajah Sumatera</h2>
+          <p class="section-subtitle">
+            Maskot dan ikon utama Taman Nasional Way Kambas
+          </p>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="konservasi-grid">
+          <div class="konservasi-image reveal">
+            <img
+              src="assets/images/gajah_catur.png"
+              alt="Pemandangan alam hutan tropis dengan padang rumput hijau dan langit biru"
+              loading="lazy"
+            >
+            <span class="konservasi-image-badge">Elephas maximus sumatranus</span>
+          </div>
+          <div class="konservasi-content reveal reveal-delay-1">
+            <h3>Pusat Latihan Gajah</h3>
+            <p class="scientific-name">Elephas maximus sumatranus — Terancam Punah (Endangered)</p>
+            <p>
+              TNWK menjadi rumah bagi <strong>Pusat Latihan Gajah (PLG)</strong> atau
+              <em>Elephant Training Center</em> pertama di Indonesia, yang telah beroperasi
+              sejak tahun 1985. Pusat ini berperan penting dalam konservasi, pelatihan,
+              dan penelitian Gajah Sumatera.
+            </p>
+            <p>
+              Dalam beberapa tahun terakhir, konsep wisata di PLG telah bergeser secara
+              signifikan — dari atraksi hiburan (seperti naik gajah dan sepak bola gajah)
+              menjadi <strong>wisata edukasi dan kesejahteraan satwa</strong>. Kini
+              pengunjung dapat mengamati, belajar, dan berinteraksi terbatas (misalnya
+              memberi makan) dengan gajah jinak, selalu didampingi oleh mahout (pawang gajah).
+            </p>
+            <p>
+              <strong>Waktu terbaik</strong> untuk mengamati aktivitas gajah adalah pada
+              pagi hari (pukul 06.00–07.00) dan sore hari (pukul 15.00–16.00), saat
+              jam mandi gajah di sungai.
+            </p>
+            <div class="konservasi-highlight">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+              </svg>
+              <span class="konservasi-highlight-text">
+                Dari atraksi ke edukasi — fokus pada kesejahteraan satwa.
+                Setiap interaksi dengan gajah didampingi pawang profesional.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4: FLORA & FAUNA — Big Five + satwa lain
+         ============================================================ -->
+    <section id="fauna" class="section section-alt" aria-labelledby="fauna-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Keanekaragaman Hayati</span>
+          <h2 id="fauna-title" class="section-title">Flora &amp; Fauna Dilindungi</h2>
+          <p class="section-subtitle">
+            TNWK melindungi "Big Five Mammals" Sumatera dan berbagai satwa endemik lainnya
+          </p>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="fauna-grid">
+          <!-- Gajah Sumatera -->
+          <article class="fauna-card reveal">
+            <img
+              class="fauna-card-image"
+              src="assets/images/gajah-sumatra.jpg"
+              alt="Gajah Sumatera berdiri di padang rumput TNWK"
+              loading="lazy"
+            >
+            <div class="fauna-card-body">
+              <h3 class="fauna-card-name">Gajah Sumatera</h3>
+              <p class="fauna-card-scientific">Elephas maximus sumatranus</p>
+              <span class="fauna-card-status danger">Terancam Punah</span>
+              <p class="fauna-card-desc">
+                Spesies ikonik TNWK. Populasi terbesar di Sumatera bagian selatan
+                berada di kawasan ini.
+              </p>
+            </div>
+          </article>
+
+          <!-- Harimau Sumatera -->
+          <article class="fauna-card reveal reveal-delay-1">
+            <img
+              class="fauna-card-image"
+              src="assets/images/harimau-sumatra.jpg"
+              alt="Harimau Sumatera (Panthera tigris sumatrensis) di habitat alaminya"
+              loading="lazy"
+            >
+            <div class="fauna-card-body">
+              <h3 class="fauna-card-name">Harimau Sumatera</h3>
+              <p class="fauna-card-scientific">Panthera tigris sumatrensis</p>
+              <span class="fauna-card-status danger">Terancam Punah</span>
+              <p class="fauna-card-desc">
+                Subspesies harimau yang hanya ditemukan di Sumatera. Salah satu
+                karnivora puncak yang dilindungi di TNWK.
+              </p>
+            </div>
+          </article>
+
+          <!-- Badak Sumatera -->
+          <article class="fauna-card reveal reveal-delay-2">
+            <img
+              class="fauna-card-image"
+              src="assets/images/badak-sumatra.jpg"
+              alt="Badak Sumatera (Dicerorhinus sumatrensis) di habitat hutan"
+              loading="lazy"
+            >
+            <div class="fauna-card-body">
+              <h3 class="fauna-card-name">Badak Sumatera</h3>
+              <p class="fauna-card-scientific">Dicerorhinus sumatrensis</p>
+              <span class="fauna-card-status danger">Kritis (Critically Endangered)</span>
+              <p class="fauna-card-desc">
+                Salah satu badak paling langka di dunia. TNWK menjadi salah satu
+                benteng terakhir perlindungannya.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tapir -->
+          <article class="fauna-card reveal reveal-delay-3">
+            <img
+              class="fauna-card-image"
+              src="assets/images/tapir.jpg"
+              alt="Tapir (Tapirus indicus) dengan corak hitam putih khasnya"
+              loading="lazy"
+            >
+            <div class="fauna-card-body">
+              <h3 class="fauna-card-name">Tapir</h3>
+              <p class="fauna-card-scientific">Tapirus indicus</p>
+              <span class="fauna-card-status warning">Rentan (Vulnerable)</span>
+              <p class="fauna-card-desc">
+                Mamalia herbivora dengan ciri khas moncong pendek. Dapat ditemukan
+                di area hutan dataran rendah TNWK.
+              </p>
+            </div>
+          </article>
+
+          <!-- Beruang Madu -->
+          <article class="fauna-card reveal reveal-delay-4">
+            <img
+              class="fauna-card-image"
+              src="assets/images/beruang-madu.jpg"
+              alt="Beruang Madu (Helarctos malayanus) memanjat pohon"
+              loading="lazy"
+            >
+            <div class="fauna-card-body">
+              <h3 class="fauna-card-name">Beruang Madu</h3>
+              <p class="fauna-card-scientific">Helarctos malayanus</p>
+              <span class="fauna-card-status warning">Rentan (Vulnerable)</span>
+              <p class="fauna-card-desc">
+                Spesies beruang terkecil di dunia. Aktif di malam hari dan
+                gemar memanjat pohon untuk mencari madu.
+              </p>
+            </div>
+          </article>
+
+          <!-- Satwa Lain -->
+          <article class="fauna-card reveal reveal-delay-5">
+            <img
+              class="fauna-card-image"
+              src="assets/images/primata.jpg"
+              alt="Primata dan burung endemik di hutan TNWK"
+              loading="lazy"
+            >
+            <div class="fauna-card-body">
+              <h3 class="fauna-card-name">Primata &amp; Burung</h3>
+              <p class="fauna-card-scientific">Enam jenis primata &amp; burung endemik</p>
+              <span class="fauna-card-status warning">Dilindungi</span>
+              <p class="fauna-card-desc">
+                TNWK menjadi habitat enam jenis primata, rusa sambar, kijang,
+                serta berbagai jenis burung endemik Sumatera.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5: AKTIVITAS WISATA — Card grid
+         ============================================================ -->
+    <section id="aktivitas" class="section" aria-labelledby="aktivitas-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Pengalaman Wisata</span>
+          <h2 id="aktivitas-title" class="section-title">Aktivitas di TNWK</h2>
+          <p class="section-subtitle">
+            Berbagai kegiatan edukatif dan rekreatif yang bisa kamu nikmati
+            di kawasan Taman Nasional Way Kambas
+          </p>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="aktivitas-grid">
+          <article class="aktivitas-card reveal">
+            <div class="aktivitas-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18.5 2.5a2.5 2.5 0 0 1 3 3l-9 9-4 1 1-4 9-9z"/>
+                <path d="M13 4h6v6"/>
+                <path d="M19 13v5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/>
+              </svg>
+            </div>
+            <h3>Edukasi PLG</h3>
+            <p>
+              Belajar langsung tentang konservasi gajah di Pusat Latihan Gajah.
+              Berinteraksi dengan gajah jinak didampingi mahout profesional.
+            </p>
+          </article>
+
+          <article class="aktivitas-card reveal reveal-delay-1">
+            <div class="aktivitas-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                <path d="M2 2l7.586 7.586"/>
+                <circle cx="11" cy="11" r="2"/>
+              </svg>
+            </div>
+            <h3>Susur Sungai</h3>
+            <p>
+              Nikmati ketenangan alam dengan kano atau susur sungai di kawasan
+              Way Kanan. Amati satwa liar dari jarak aman di tepi sungai.
+            </p>
+          </article>
+
+          <article class="aktivitas-card reveal reveal-delay-2">
+            <div class="aktivitas-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.5 6.5a3.5 3.5 0 0 1-7 0c0-1.9 3.5-4.5 3.5-4.5s3.5 2.6 3.5 4.5z"/>
+                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                <path d="M14.5 14.5l-3-3"/>
+                <path d="M9 11l-3 3"/>
+              </svg>
+            </div>
+            <h3>Birdwatching</h3>
+            <p>
+              TNWK adalah surga bagi pengamat burung dengan berbagai spesies
+              endemik dan migran. Bawa teropong dan kamera untuk pengalaman terbaik.
+            </p>
+          </article>
+
+          <article class="aktivitas-card reveal reveal-delay-3">
+            <div class="aktivitas-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18"/>
+                <path d="M5 21V7l8-4v18"/>
+                <path d="M19 21V11l-6-4"/>
+                <path d="M9 9v.01"/>
+                <path d="M9 12v.01"/>
+                <path d="M13 12v.01"/>
+                <path d="M13 9v.01"/>
+              </svg>
+            </div>
+            <h3>Camping</h3>
+            <p>
+              Rasakan pengalaman berkemah di area kemping Way Kanan. Nikmati
+              malam di tengah hutan dengan suara alam yang menenangkan.
+            </p>
+          </article>
+
+          <article class="aktivitas-card reveal reveal-delay-4">
+            <div class="aktivitas-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8"/>
+                <path d="M12 17v4"/>
+              </svg>
+            </div>
+            <h3>Eco-Lodge</h3>
+            <p>
+              Menginap di resort atau eco-lodge dalam kawasan. Kapasitas umum
+              4 orang per kamar dengan pemandangan alam yang memukau.
+            </p>
+          </article>
+
+          <article class="aktivitas-card reveal reveal-delay-5">
+            <div class="aktivitas-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                <line x1="6" y1="1" x2="6" y2="4"/>
+                <line x1="10" y1="1" x2="10" y2="4"/>
+                <line x1="14" y1="1" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <h3>Kuliner Lokal</h3>
+            <p>
+              Cicipi kuliner khas Lampung dan hidangan internasional di restoran
+              kawasan. Nikmati makanan segar dengan pemandangan alam terbuka.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6: GALERI — Grid foto dengan lightbox
+         ============================================================ -->
+    <section id="galeri" class="section section-alt" aria-labelledby="galeri-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Dokumentasi</span>
+          <h2 id="galeri-title" class="section-title">Galeri Foto</h2>
+          <p class="section-subtitle">
+            Jelajahi keindahan TNWK melalui jendela visual
+          </p>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="galeri-grid" role="list" aria-label="Galeri foto TNWK">
+          <div class="galeri-item reveal" role="listitem" data-index="0">
+            <img
+              src="assets/images/01_gajah_sumatera.png"
+              alt="Pemandangan hutan tropis dari ketinggian dengan kabut pagi"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-1" role="listitem" data-index="1">
+            <img
+              src="assets/images/02_badak_sumatera.png"
+              alt="Pemandangan alam hutan dengan pepohonan hijau dan sungai"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item galeri-item-tall reveal reveal-delay-2" role="listitem" data-index="2">
+            <img
+              src="assets/images/03_rangkong_gading.png"
+              alt="Hutan tropis lebat dengan sinar matahari menembus kanopi pepohonan"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-3" role="listitem" data-index="3">
+            <img
+              src="assets/images/04_suasana_hutan_tnwk.png"
+              alt="Sungai dengan air jernih dan pepohonan hijau di tepian"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-4" role="listitem" data-index="4">
+            <img
+              src="assets/images/05_pusat_latihan_gajah.png"
+              alt="Pemandangan alam dengan pepohonan hijau di area hutan konservasi"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-1" role="listitem" data-index="5">
+            <img
+              src="assets/images/07_sungai_way_kanan.png"
+              alt="Sungai Way Kanan dengan air jernih mengalir di tengah hutan tropis TNWK"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-2" role="listitem" data-index="6">
+            <img
+              src="assets/images/06_safari_way_kambas.png"
+              alt="Safari menyusuri hutan TNWK dengan kendaraan terbuka, melihat satwa liar"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-3" role="listitem" data-index="7">
+            <img
+              src="assets/images/08_wisata_edukasi.png"
+              alt="Wisata edukasi di Pusat Latihan Gajah TNWK, berinteraksi dengan gajah Sumatera"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-4" role="listitem" data-index="8">
+            <img
+              src="assets/images/09_camp_gunung_campang.png"
+              alt="Area perkemahan Gunung Campang dengan suasana alam yang asri di TNWK"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+          <div class="galeri-item reveal reveal-delay-5" role="listitem" data-index="9">
+            <img
+              src="assets/images/10_gerbang_tnwk.png"
+              alt="Gerbang masuk Taman Nasional Way Kambas yang megah dikelilingi pepohonan"
+              loading="lazy"
+            >
+            <div class="galeri-item-overlay" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7: INFO KUNJUNGAN — Peta, rute, tiket
+         ============================================================ -->
+    <section id="info" class="section" aria-labelledby="info-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Panduan Wisata</span>
+          <h2 id="info-title" class="section-title">Informasi Kunjungan</h2>
+          <p class="section-subtitle">
+            Semua yang perlu kamu tahu sebelum berkunjung ke Taman Nasional Way Kambas
+          </p>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-map reveal">
+            <!--
+              KEAMANAN: Google Maps iframe via HTTPS.
+              referrerpolicy="no-referrer-when-downgrade" untuk privasi.
+            -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.214422630362!2d105.7034689!3d-5.4504973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e40bf5ecfcb6a8b%3A0x4027a76e352eb30!2sTaman%20Nasional%20Way%20Kambas!5e0!3m2!1sen!2sid!4v1690000000000"
+              referrerpolicy="no-referrer-when-downgrade"
+              loading="lazy"
+              title="Peta lokasi Taman Nasional Way Kambas"
+              aria-label="Peta Google Maps menunjuk lokasi TNWK di Lampung Timur"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="info-details reveal reveal-delay-1">
+            <h3>Panduan &amp; Rute</h3>
+
+            <div class="info-list">
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <div class="info-item-content">
+                  <strong>Alamat</strong>
+                  <span>Desa Rajabasa Lama, Kec. Labuhan Ratu, Kab. Lampung Timur, Provinsi Lampung</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="4" y1="9" x2="20" y2="9"></line>
+                  <line x1="4" y1="15" x2="20" y2="15"></line>
+                  <line x1="10" y1="3" x2="8" y2="21"></line>
+                  <line x1="16" y1="3" x2="14" y2="21"></line>
+                </svg>
+                <div class="info-item-content">
+                  <strong>Rute dari Bandar Lampung</strong>
+                  <span>±110–112 km (±2–3 jam) via Jalan Lintas Timur Sumatera → Sukadana/Way Jepara → Rajabasa Lama</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <div class="info-item-content">
+                  <strong>Jam Buka</strong>
+                  <span>Setiap hari, pukul 08.00 – 17.00 WIB</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="8.5" cy="7" r="4"></circle>
+                  <polyline points="17 11 19 13 23 9"></polyline>
+                </svg>
+                <div class="info-item-content">
+                  <strong>Harga Tiket</strong>
+                  <span>Rp7.000 – Rp30.000/orang (tergantung hari &amp; sumber)</span>
+                </div>
+              </div>
+            </div>
+
+            <!--
+              DISCLAIMER TIKET: Harga dapat berubah. Pengunjung wajib
+              cek info resmi terbaru sebelum berkunjung.
+            -->
+            <div class="ticket-box">
+              <h4>Tiket Masuk Kawasan</h4>
+              <p class="ticket-price">Rp7.000 – Rp30.000</p>
+              <p class="ticket-disclaimer">
+                ⚠ Harga dapat berubah. Cek info resmi terbaru sebelum berkunjung.
+                Tiket kendaraan roda empat dikenakan biaya terpisah.
+              </p>
+            </div>
+
+            <div class="route-box">
+              <h4>Waktu Terbaik Berkunjung</h4>
+              <p>
+                Pagi hari (06.00–07.00) atau sore hari (15.00–16.00) untuk
+                menyaksikan aktivitas gajah mandi di sungai.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8: TESTIMONI — Kutipan pengunjung (ILUSTRASI)
+         ============================================================ -->
+    <section id="testimoni" class="section testimoni" aria-labelledby="testimoni-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Kata Pengunjung</span>
+          <h2 id="testimoni-title" class="section-title">Apa Kata Mereka</h2>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <!--
+          CATATAN: Testimoni berikut adalah ILUSTRASI dan bukan
+          berdasarkan data wawancara riil. Hanya sebagai contoh
+          representasi visual section testimoni.
+        -->
+        <div class="testimoni-carousel reveal" role="region" aria-label="Testimoni pengunjung" aria-roledescription="carousel">
+          <div class="testimoni-slide active" role="group" aria-roledescription="slide">
+            <p class="testimoni-quote">
+              Pengalaman yang luar biasa! Belajar langsung tentang konservasi
+              gajah Sumatera dan berinteraksi dengan mereka di Pusat Latihan
+              Gajah adalah momen yang tak terlupakan.
+            </p>
+            <p class="testimoni-author">— Andi Pratama</p>
+            <p class="testimoni-role">Wisatawan, Jakarta</p>
+          </div>
+
+          <div class="testimoni-slide" role="group" aria-roledescription="slide">
+            <p class="testimoni-quote">
+              Susur sungai di Way Kanan sangat menenangkan. Bisa melihat
+              langsung satwa liar dari jarak aman sambil menikmati udara
+              segar hutan. Recommended!
+            </p>
+            <p class="testimoni-author">— Sari Dewi</p>
+            <p class="testimoni-role">Pecinta Alam, Bandung</p>
+          </div>
+
+          <div class="testimoni-slide" role="group" aria-roledescription="slide">
+            <p class="testimoni-quote">
+              Eco-lodge-nya nyaman dan pemandangannya indah. Staf sangat
+              ramah dan informatif. Tempat yang sempurna untuk rehat dari
+              hiruk-pikuk kota.
+            </p>
+            <p class="testimoni-author">— Budi Hartono</p>
+            <p class="testimoni-role">Keluarga, Surabaya</p>
+          </div>
+        </div>
+
+        <div class="testimoni-controls" role="tablist" aria-label="Navigasi testimoni">
+          <button class="testimoni-dot active" role="tab" aria-selected="true" aria-label="Testimoni 1" data-slide="0"></button>
+          <button class="testimoni-dot" role="tab" aria-selected="false" aria-label="Testimoni 2" data-slide="1"></button>
+          <button class="testimoni-dot" role="tab" aria-selected="false" aria-label="Testimoni 3" data-slide="2"></button>
+        </div>
+
+        <p class="testimoni-note">
+          Testimoni di atas adalah ilustrasi dan bukan merupakan data wawancara riil.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9: CTA + KONTAK — Form kontak client-side
+         ============================================================ -->
+    <section id="kontak" class="cta-section" aria-labelledby="kontak-title">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-label">Hubungi Kami</span>
+          <h2 id="kontak-title" class="section-title">Siap Bertualang?</h2>
+          <p class="section-subtitle">
+            Punya pertanyaan tentang kunjungan ke TNWK? Kirim pesan melalui
+            form di bawah. Kami akan merespons segera.
+          </p>
+          <div class="section-divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="contact-form-wrapper reveal reveal-delay-1">
+          <!--
+            KEAMANAN:
+            - Form ini TIDAK memproses data di server sendiri (tidak ada backend).
+            - Data akan dikirim ke Formspree (layanan pihak ketiga) via HTTPS.
+            - Validasi dilakukan di sisi client SEBAGAI LAPISAN PERTAMA,
+              BUKAN pengganti validasi server-side.
+            - Honeypot field tersembunyi untuk menahan bot sederhana.
+            - Data dari input ditampilkan kembali menggunakan textContent,
+              BUKAN innerHTML, untuk mencegah XSS.
+          -->
+          <form id="contactForm" novalidate action="https://formspree.io/f/your-form-id" method="POST">
+            <!-- Honeypot field — tidak terlihat oleh manusia, tetapi bot akan mengisinya -->
+            <div class="form-honeypot" aria-hidden="true">
+              <label for="website">Jangan diisi</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="name">Nama Lengkap</label>
+              <input
+                class="form-input"
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Masukkan nama lengkap"
+                required
+                minlength="2"
+                maxlength="100"
+                autocomplete="name"
+                aria-describedby="nameError"
+              >
+              <span class="form-error" id="nameError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Alamat Email</label>
+              <input
+                class="form-input"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="contoh@email.com"
+                required
+                maxlength="254"
+                autocomplete="email"
+                aria-describedby="emailError"
+              >
+              <span class="form-error" id="emailError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Pesan</label>
+              <textarea
+                class="form-textarea"
+                id="message"
+                name="message"
+                placeholder="Tulis pesan atau pertanyaan Anda di sini..."
+                required
+                minlength="10"
+                maxlength="2000"
+                aria-describedby="messageError"
+              ></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button class="form-submit" type="submit">
+              Kirim Pesan
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-legal">
+              Data Anda tidak akan dibagikan kepada pihak ketiga manapun.
+              Dengan mengirimkan form, Anda menyetujui kebijakan privasi kami.
+            </p>
+          </form>
+
+          <!-- Success state (ditampilkan setelah submit sukses) -->
+          <div class="form-success" id="formSuccess">
+            <div class="form-success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3>Pesan Terkirim!</h3>
+            <p>Terima kasih, pesan Anda telah kami terima. Kami akan menghubungi Anda segera.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>TNW<span>K</span></h3>
+          <p>
+            Taman Nasional Way Kambas — Benteng Terakhir Perlindungan
+            Satwa Liar di Sumatera bagian selatan. Melestarikan
+            keanekaragaman hayati untuk generasi mendatang.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#konservasi">Konservasi</a></li>
+            <li><a href="#fauna">Flora &amp; Fauna</a></li>
+            <li><a href="#aktivitas">Aktivitas</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#info">Info Kunjungan</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Ikuti Kami</h4>
+          <ul class="footer-links">
+            <li>
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook TNWK">
+                Facebook
+              </a>
+            </li>
+            <li>
+              <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram TNWK">
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@Waykambasnp" target="_blank" rel="noopener noreferrer" aria-label="YouTube TNWK">
+                YouTube
+              </a>
+            </li>
+          </ul>
+          <div class="footer-social">
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z"/>
+              </svg>
+            </a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@Waykambasnp" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.94 2C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Taman Nasional Way Kambas. Data &amp; konten berdasarkan
+          sumber resmi dan publikasi ilmiah.
+          <br>
+          Website ini adalah project demo — tidak terafiliasi langsung dengan
+          instansi pemerintah.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LIGHTBOX — Modal untuk galeri foto
+       Dibangun dengan vanilla JS, tanpa library eksternal.
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup galeri" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto sebelumnya" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Foto selanjutnya" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+    <img class="lightbox-image" id="lightboxImage" src="" alt="">
+    <span class="lightbox-counter" id="lightboxCounter" aria-live="polite"></span>
+  </div>
+
+  <!-- JavaScript utama — defer untuk tidak blocking render -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

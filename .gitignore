@@ -1,0 +1,19 @@
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Node (jika ada yang menambahkan build tool nanti)
+node_modules/
+npm-debug.log*
+package-lock.json
